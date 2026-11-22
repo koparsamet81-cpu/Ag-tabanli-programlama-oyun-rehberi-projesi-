@@ -145,27 +145,27 @@
   color: #4b9d09;
 }
 
-#ores tbody tr:nth-child(1) { background-image: url("../../images/ore-copper.png"); }
-#ores tbody tr:nth-child(2) { background-image: url("../../images/ore-tin.png"); }
-#ores tbody tr:nth-child(3) { background-image: url("../../images/ore-iron.png"); }
-#ores tbody tr:nth-child(4) { background-image: url("../../images/ore-lead.png"); }
-#ores tbody tr:nth-child(5) { background-image: url("../../images/ore-silver.png"); }
-#ores tbody tr:nth-child(6) { background-image: url("../../images/ore-tungsten.png"); }
-#ores tbody tr:nth-child(7) { background-image: url("../../images/ore-gold.png"); }
-#ores tbody tr:nth-child(8) { background-image: url("../../images/ore-platinum.png"); }
-#ores tbody tr:nth-child(9) { background-image: url("../../images/ore-meteorite.png"); }
-#ores tbody tr:nth-child(10) { background-image: url("../../images/ore-demonite.png"); }
-#ores tbody tr:nth-child(11) { background-image: url("../../images/ore-crimtane.png"); }
-#ores tbody tr:nth-child(12) { background-image: url("../../images/ore-obsidian.png"); }
-#ores tbody tr:nth-child(13) { background-image: url("../../images/ore-hellstone.png"); }
-#ores tbody tr:nth-child(14) { background-image: url("../../images/ore-cobalt.png"); }
-#ores tbody tr:nth-child(15) { background-image: url("../../images/ore-palladium.png"); }
-#ores tbody tr:nth-child(16) { background-image: url("../../images/ore-mythril.png"); }
-#ores tbody tr:nth-child(17) { background-image: url("../../images/ore-orichalcum.png"); }
-#ores tbody tr:nth-child(18) { background-image: url("../../images/ore-adamantite.png"); }
-#ores tbody tr:nth-child(19) { background-image: url("../../images/ore-titanium.png"); }
-#ores tbody tr:nth-child(20) { background-image: url("../../images/ore-chlorophyte.png"); }
-#ores tbody tr:nth-child(21) { background-image: url("../../images/ore-luminite.png"); }
+#ores tbody tr:nth-child(1) { background-image: url("../../images/terraria-ores/ore-copper.png"); }
+#ores tbody tr:nth-child(2) { background-image: url("../../images/terraria-ores/ore-tin.png"); }
+#ores tbody tr:nth-child(3) { background-image: url("../../images/terraria-ores/ore-iron.png"); }
+#ores tbody tr:nth-child(4) { background-image: url("../../images/terraria-ores/ore-lead.png"); }
+#ores tbody tr:nth-child(5) { background-image: url("../../images/terraria-ores/ore-silver.png"); }
+#ores tbody tr:nth-child(6) { background-image: url("../../images/terraria-ores/ore-tungsten.png"); }
+#ores tbody tr:nth-child(7) { background-image: url("../../images/terraria-ores/ore-gold.png"); }
+#ores tbody tr:nth-child(8) { background-image: url("../../images/terraria-ores/ore-platinum.png"); }
+#ores tbody tr:nth-child(9) { background-image: url("../../images/terraria-ores/ore-meteorite.png"); }
+#ores tbody tr:nth-child(10) { background-image: url("../../images/terraria-ores/ore-demonite.png"); }
+#ores tbody tr:nth-child(11) { background-image: url("../../images/terraria-ores/ore-crimtane.png"); }
+#ores tbody tr:nth-child(12) { background-image: url("../../images/terraria-ores/ore-obsidian.png"); }
+#ores tbody tr:nth-child(13) { background-image: url("../../images/terraria-ores/ore-hellstone.png"); }
+#ores tbody tr:nth-child(14) { background-image: url("../../images/terraria-ores/ore-cobalt.png"); }
+#ores tbody tr:nth-child(15) { background-image: url("../../images/terraria-ores/ore-palladium.png"); }
+#ores tbody tr:nth-child(16) { background-image: url("../../images/terraria-ores/ore-mythril.png"); }
+#ores tbody tr:nth-child(17) { background-image: url("../../images/terraria-ores/ore-orichalcum.png"); }
+#ores tbody tr:nth-child(18) { background-image: url("../../images/terraria-ores/ore-adamantite.png"); }
+#ores tbody tr:nth-child(19) { background-image: url("../../images/terraria-ores/ore-titanium.png"); }
+#ores tbody tr:nth-child(20) { background-image: url("../../images/terraria-ores/ore-chlorophyte.png"); }
+#ores tbody tr:nth-child(21) { background-image: url("../../images/terraria-ores/ore-luminite.png"); }
 
 #ores tbody tr:nth-child(19),
 #ores tbody tr:nth-child(20) {
