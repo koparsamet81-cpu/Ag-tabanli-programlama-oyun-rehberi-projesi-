@@ -3,21 +3,3 @@ main {
   linear-gradient(rgba(244, 244, 244, 0.66), rgba(244, 244, 244, 0.66)),
   url("../backgrounds/minecraftarkaplan.jpg") center / cover no-repeat fixed;
 }
-
-.minecraft-recipes-link {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.7rem 1rem;
-  border: 2px solid #5b4028;
-  border-radius: 0.35rem;
-  background: #76552f;
-  color: #fff;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.minecraft-recipes-link:hover,
-.minecraft-recipes-link:focus-visible {
-  background: #5b4028;
-  text-decoration: underline;
-}

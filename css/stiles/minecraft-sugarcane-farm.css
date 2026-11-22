@@ -1,0 +1,114 @@
+main {
+  background:
+    linear-gradient(rgba(244, 244, 244, 0.66), rgba(244, 244, 244, 0.66)),
+    url("../backgrounds/minecraftarkaplan.jpg") center / cover no-repeat fixed;
+}
+
+.farm-guide {
+  width: min(100%, 62rem);
+  margin: 0 auto;
+}
+
+.farm-guide h1 {
+  margin-top: 0;
+}
+
+.farm-intro {
+  line-height: 1.6;
+}
+
+.materials {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid rgba(0, 82, 141, 0.2);
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.materials h2 {
+  margin-top: 0;
+}
+
+.materials-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.material-row {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0.35rem;
+  border-radius: 0.35rem;
+  background: #f3f5f7;
+}
+
+.material-icon {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  object-fit: contain;
+  border-radius: 0.45rem;
+  background: #e1e8f0;
+  image-rendering: pixelated;
+}
+
+.material-name {
+  min-width: 0;
+}
+
+.material-row strong {
+  padding: 0 0.5rem;
+}
+
+.farm-scroll-track {
+  position: relative;
+  height: 1000vh;
+}
+
+.farm-scroll-stage {
+  position: sticky;
+  top: 0;
+  display: grid;
+  height: 100vh;
+  place-items: center;
+  padding: 1.5rem;
+  background: #142019;
+}
+
+.farm-scroll-content {
+  width: min(100%, 70rem);
+  text-align: center;
+}
+
+.farm-scroll-content h2,
+.farm-scroll-content p {
+  color: #fff;
+}
+
+.farm-scroll-content h2 {
+  margin-top: 0;
+}
+
+.farm-scroll-content video {
+  display: block;
+  width: 100%;
+  max-height: calc(100vh - 11rem);
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  object-fit: contain;
+  background: #f6f6f6;
+}
+
+@media (max-width: 560px) {
+  .materials-list {
+    grid-template-columns: 1fr;
+  }
+}
