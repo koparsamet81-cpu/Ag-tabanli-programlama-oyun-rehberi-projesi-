@@ -50,14 +50,13 @@ main {
 }
 
 .material-icon {
-  display: grid;
-  width: 2.5rem;
-  height: 2.5rem;
-  place-items: center;
+  display: block;
+  width: 3rem;
+  height: 3rem;
+  aspect-ratio: 1 / 1;
   object-fit: contain;
   border-radius: 0.45rem;
   background: #e1e8f0;
-  image-rendering: pixelated;
 }
 
 .material-name {

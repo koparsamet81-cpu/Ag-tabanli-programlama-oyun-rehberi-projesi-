@@ -1,0 +1,4 @@
+/output/
+__pycache__/
+*.py[cod]
+/infos_and_texts/*.mp4

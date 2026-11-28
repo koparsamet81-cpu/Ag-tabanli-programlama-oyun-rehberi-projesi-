@@ -2,7 +2,23 @@ const track = document.querySelector("[data-scroll-video]");
 const video = track && track.querySelector("video");
 
 if (track && video) {
+    const referenceDuration = Number(track.dataset.scrollReferenceDuration);
+    const referenceHeightVh = Number(track.dataset.scrollReferenceHeightVh);
     let frameRequest = null;
+
+    function updateScrollTrackHeight() {
+        if (!Number.isFinite(video.duration) || video.duration <= 0) {
+            return;
+        }
+
+        if (!Number.isFinite(referenceDuration) || referenceDuration <= 0
+            || !Number.isFinite(referenceHeightVh) || referenceHeightVh <= 0) {
+            console.error("Scroll video requires positive reference duration and height values.");
+            return;
+        }
+
+        track.style.height = `${referenceHeightVh * video.duration / referenceDuration}vh`;
+    }
 
     function updateVideoFrame() {
         frameRequest = null;
@@ -23,13 +39,18 @@ if (track && video) {
         }
     }
 
+    function handleVideoMetadata() {
+        updateScrollTrackHeight();
+        scheduleVideoFrame();
+    }
+
     function scheduleVideoFrame() {
         if (frameRequest === null) {
             frameRequest = requestAnimationFrame(updateVideoFrame);
         }
     }
 
-    video.addEventListener("loadedmetadata", scheduleVideoFrame);
+    video.addEventListener("loadedmetadata", handleVideoMetadata);
     window.addEventListener("scroll", scheduleVideoFrame, { passive: true });
     window.addEventListener("resize", scheduleVideoFrame);
     scheduleVideoFrame();
