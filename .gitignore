@@ -2,3 +2,4 @@
 __pycache__/
 *.py[cod]
 /infos_and_texts/*.mp4
+/tools/mc-farm-animator/
