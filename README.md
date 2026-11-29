@@ -17,3 +17,7 @@ https://drive.google.com/file/d/18cEjKzMTILdhgHLWPb-LrSZBRJUhAYcY/view?usp=shari
 Hafta 4
 https://drive.google.com/file/d/1RvkcqL6olSgOfJcfjhf-WqeA2jkj8-Vg/view?usp=sharing
 
+Hafta 5
+https://drive.google.com/file/d/1tFokUDVdMZvsxQXZcDfG3LsaQnBJehGV/view?usp=sharing
+
+
