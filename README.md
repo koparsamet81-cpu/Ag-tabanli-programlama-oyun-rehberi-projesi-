@@ -6,7 +6,7 @@ https://drive.google.com/drive/folders/1mbE4NdMe3WEJNDgrJRJHfya6X8jZizR8?usp=sha
 Hafta hafta videoların isimleri ve linkleri:
 
 Hafta 1 
-https://drive.google.com/file/d/1kLT7F81DFtYG4hl_CClgYQ60ueIWpHC_/view?usp=drivesdk
+https://drive.google.com/file/d/1kLT7F81DFtYG4hl_CClgYQ60ueIWpHC_/view?usp=sharing
 
 Hafta 2
 https://drive.google.com/file/d/1ZgPwtbkvUDKXnB0TwCmj2zNohOF9xinl/view?usp=sharing
