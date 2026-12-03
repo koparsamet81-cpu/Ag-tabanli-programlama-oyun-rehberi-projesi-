@@ -20,4 +20,32 @@ https://drive.google.com/file/d/1RvkcqL6olSgOfJcfjhf-WqeA2jkj8-Vg/view?usp=shari
 Hafta 5
 https://drive.google.com/file/d/1tFokUDVdMZvsxQXZcDfG3LsaQnBJehGV/view?usp=sharing
 
+---
+
+## Oyun Atlası – Oyun Rehberi Projesi
+
+**Geliştirici:** Samet Kopar | **Öğrenci numarası:** 24290409
+
+Oyun Atlası; Minecraft, Elden Ring, Terraria ve Seven Days to Die oyunları için içerik ve rehber sayfaları sunan, HTML, CSS ve JavaScript ile hazırlanmış bir web projesidir. Oyuncular ana sayfadan oyunları seçerek ilgili bilgilere ve rehberlere ulaşabilir.
+
+### Proje içeriği
+
+- Minecraft üretim tarifleri, eşya görselleri ve çiftlik rehberleri
+- Şeker kamışı, demir golem ve nano crop çiftlikleri için aşağı kaydırdıkça ilerleyen kurulum videoları
+- Terraria boss, kaynak ve harita rehberleri
+- Elden Ring ve Seven Days to Die tanıtım sayfaları
+- Anasayfa, giriş, kayıt ve iletişim sayfaları
+
+### Projeyi çalıştırma
+
+1. Depoyu klonlayın veya GitHub sayfasından ZIP olarak indirin:
+
+   ```bash
+   git clone https://github.com/koparsamet81-cpu/Ag-tabanli-programlama-oyun-rehberi-projesi-.git
+   ```
+
+2. Proje klasörünü Visual Studio Code ile açın.
+3. Live Server eklentisiyle `html/homepage.html` dosyasını başlatın.
+
+Proje statik dosyalardan oluşur; çalıştırmak için ayrıca bir sunucu uygulaması veya veritabanı kurulumu gerekmez.
 
