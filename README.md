@@ -20,6 +20,10 @@ https://drive.google.com/file/d/1RvkcqL6olSgOfJcfjhf-WqeA2jkj8-Vg/view?usp=shari
 Hafta 5
 https://drive.google.com/file/d/1tFokUDVdMZvsxQXZcDfG3LsaQnBJehGV/view?usp=sharing
 
+Hafta 6
+https://drive.google.com/file/d/10UxmYizJ6UcT39FHMjnsgadfFWpq9G3A/view?usp=sharing
+
+
 ---
 
 ## Oyun Atlası – Oyun Rehberi Projesi
