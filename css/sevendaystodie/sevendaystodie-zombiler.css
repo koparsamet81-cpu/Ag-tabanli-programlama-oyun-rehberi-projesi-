@@ -1,0 +1,158 @@
+.boss-guide {
+  width: min(100%, 76rem);
+  margin: 0 auto;
+  padding: 1.5rem;
+  border-radius: 0.4rem;
+  background-color: rgba(243, 232, 208, 0.94);
+}
+
+.boss-progression {
+  margin: 1.5rem 0 2rem;
+  padding: 1rem 1.2rem;
+  border-left: 4px solid var(--footer-bg);
+  background-color: rgba(0, 82, 141, 0.06);
+}
+
+.boss-progression h2 {
+  margin: 0 0 0.75rem;
+}
+
+.boss-progression p {
+  margin: 0.8rem 0 0;
+  line-height: 1.5;
+}
+
+.boss-index {
+  margin: 1.5rem 0 2.5rem;
+  padding: 1rem 0;
+  border-top: 2px solid var(--footer-bg);
+  border-bottom: 2px solid var(--footer-bg);
+}
+
+.boss-index h2,
+.boss-index h3,
+.boss-group h2 {
+  margin-top: 0;
+}
+
+.boss-index-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.boss-index ol {
+  margin: 0;
+  padding-left: 1.35rem;
+}
+
+.boss-index li {
+  margin: 0.3rem 0;
+}
+
+.boss-index a {
+  color: var(--header-bg);
+  text-underline-offset: 0.15em;
+}
+
+.boss-group {
+  margin-top: 2.5rem;
+  scroll-margin-top: 1rem;
+}
+
+.boss-group > h2 {
+  padding: 0.65rem 0.8rem;
+  border-left: 4px solid var(--footer-bg);
+  background-color: rgba(0, 82, 141, 0.08);
+}
+
+.zombie-variant-grid,
+.zombie-species-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.zombie-variant-card,
+.zombie-species-card {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid rgba(0, 82, 141, 0.24);
+  border-radius: 0.35rem;
+  background-color: rgba(255, 255, 255, 0.72);
+}
+
+.zombie-variant-card h3,
+.zombie-species-card h3 {
+  margin: 0 0 0.55rem;
+}
+
+.zombie-variant-card p,
+.zombie-species-card p {
+  margin: 0.45rem 0;
+  line-height: 1.5;
+}
+
+.zombie-variant-card {
+  text-align: center;
+}
+
+.zombie-cutout {
+  display: block;
+  width: 100%;
+  height: 185px;
+  margin: 0 auto 0.75rem;
+  object-fit: contain;
+  background: transparent;
+  border: 0;
+  filter: drop-shadow(0 0.25rem 0.3rem rgba(0, 0, 0, 0.28));
+}
+
+.zombie-species-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.zombie-species-card .zombie-cutout {
+  height: 160px;
+}
+
+.zombie-species-card .zombie-scene {
+  display: block;
+  width: 100%;
+  height: 160px;
+  margin: 0 auto 0.75rem;
+  border-radius: 0.25rem;
+  object-fit: cover;
+}
+
+.zombie-species-card .zombie-description {
+  flex: 1;
+}
+
+.zombie-note,
+.boss-source {
+  margin-top: 2.5rem;
+  padding: 0.9rem 1rem;
+  border-left: 4px solid var(--footer-bg);
+  background: rgba(0, 82, 141, 0.07);
+  line-height: 1.55;
+}
+
+@media (max-width: 900px) {
+  .boss-index-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .boss-guide {
+    padding: 1rem;
+  }
+
+  .zombie-variant-grid,
+  .zombie-species-grid {
+    grid-template-columns: 1fr;
+  }
+}
