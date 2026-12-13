@@ -23,6 +23,10 @@ https://drive.google.com/file/d/1tFokUDVdMZvsxQXZcDfG3LsaQnBJehGV/view?usp=shari
 Hafta 6
 https://drive.google.com/file/d/10UxmYizJ6UcT39FHMjnsgadfFWpq9G3A/view?usp=sharing
 
+hafta 7
+https://drive.google.com/file/d/1qD45wlUmtqCWys3uHFLgkfQTXp3AbXKG/view?usp=sharing
+
+
 
 ---
 
