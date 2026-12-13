@@ -3,6 +3,18 @@
   --main-bg: #F3E8D0;
   --footer-bg: #0d8473;
   --text-color: #000000;
+  --surface-bg: #fffaf0;
+  --surface-border: rgba(0, 82, 141, 0.2);
+}
+
+:root.dark-theme {
+  color-scheme: dark;
+  --main-bg: #171915;
+  --header-bg: #00528d;
+  --footer-bg: #0d8473;
+  --text-color: #e8e2d5;
+  --surface-bg: #24251f;
+  --surface-border: rgba(224, 212, 177, 0.18);
 }
 
 * {
@@ -68,12 +80,61 @@ header nav {
   border-radius: 50%;
 }
 
+.theme-toggle {
+  display: grid;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  margin-right: 12px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff4d1;
+  cursor: pointer;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.24);
+  transform: rotate(-8deg);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid #fff4d1;
+  outline-offset: 3px;
+}
+
+.theme-toggle svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.theme-icon-sun {
+  display: none;
+}
+
+html.dark-theme .theme-icon-moon {
+  display: none;
+}
+
+html.dark-theme .theme-icon-sun {
+  display: block;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   color: var(--text-color);
+  background-color: var(--main-bg);
 }
 
 main {
@@ -99,6 +160,58 @@ footer {
   color: white;
   padding: 1rem;
   text-align: center;
+}
+
+html.dark-theme body > main {
+  background: var(--main-bg);
+  color: var(--text-color);
+}
+
+html.dark-theme main a {
+  color: #8fc5f2;
+}
+
+html.dark-theme .auth-card,
+html.dark-theme .boss-guide,
+html.dark-theme .boss-progression,
+html.dark-theme .recipe-notes,
+html.dark-theme .skill-note,
+html.dark-theme .zombie-note,
+html.dark-theme .materials,
+html.dark-theme .material-row,
+html.dark-theme .skill-style-card,
+html.dark-theme .skill-perk-card,
+html.dark-theme .zombie-variant-card,
+html.dark-theme .zombie-species-card {
+  border-color: var(--surface-border);
+  background-color: var(--surface-bg);
+  color: var(--text-color);
+}
+
+html.dark-theme .boss-group > h2,
+html.dark-theme .recipe-group > h2 {
+  background-color: #292a24;
+  color: var(--text-color);
+}
+
+html.dark-theme .boss-copy .boss-stats,
+html.dark-theme .recipe-result {
+  color: #b6d5eb;
+}
+
+html.dark-theme .boss-animation,
+html.dark-theme .recipe-animation {
+  border-color: var(--surface-border);
+  background-color: #30312b;
+}
+
+html.dark-theme input,
+html.dark-theme textarea,
+html.dark-theme select {
+  border-color: var(--surface-border);
+  background-color: #20211d;
+  color: var(--text-color);
+  color-scheme: dark;
 }
 
 @media (max-width: 700px) {
@@ -144,5 +257,12 @@ footer {
     top: 8px;
     right: 0;
     margin: 0 12px;
+  }
+
+  .theme-toggle {
+    position: absolute;
+    top: 9px;
+    right: 62px;
+    margin: 0;
   }
 }

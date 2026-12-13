@@ -3,9 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elden Ring</title>
+    <meta name="theme-color" content="#00528d">
+    <title>Elden Ring Haritası | Oyun Atlası</title>
     <link rel="stylesheet" href="../../css/anasayfa/common.css">
     <link rel="stylesheet" href="../../css/eldenring/eldenring.css">
+    <script src="../../js/eldenring-map.js" defer></script>
+    <script src="../../js/site-theme.js" defer></script>
 </head>
 <body>
     <header>
@@ -20,11 +23,111 @@
             </ul>
         </nav>
 
+        <button class="theme-toggle" type="button" aria-label="Koyu temaya geç" aria-pressed="false" title="Koyu temaya geç">
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.6A8.6 8.6 0 0 1 8.4 3.8 8.7 8.7 0 1 0 20.2 15.6Z"/></svg>
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
         <img class="profile-avatar" src="../../images/profile-placeholder.svg" alt="Profil">
     </header>
-    <main>
-        <h1>Elden Ring</h1>
-        <p>Elden Ring, FromSoftware tarafından geliştirilen ve George R. R. Martin ile birlikte yaratılan bir action-RPG oyunudur.</p>
+    <main class="elden-main">
+        <section class="map-intro" aria-labelledby="page-title">
+            <p class="eyebrow">OYUN ATLASI / KEŞİF HARİTASI</p>
+            <h1 id="page-title">Elden Ring Haritası</h1>
+            <p>Boss konumlarını keşfet, haritayı yakınlaştır ve kendi notların için raptiyeler ekle.</p>
+        </section>
+
+        <section class="map-explorer" aria-label="Elden Ring etkileşimli haritası">
+            <aside class="map-sidebar">
+                <div class="sidebar-heading">
+                    <span class="sidebar-mark">
+                        <img src="../../images/map-globe-icon.png" alt="">
+                    </span>
+                    <div>
+                        <h2>Harita işaretleri</h2>
+                        <p>Boss konumları ve kişisel notların</p>
+                    </div>
+                </div>
+
+                <div class="map-legend" aria-label="Harita işaretleri açıklaması">
+                    <div class="legend-row">
+                        <span class="legend-pin category-pin great-pin" aria-hidden="true"><img class="legend-marker-image" src="../../images/mapgenie-great-boss-pin.png" alt=""></span>
+                        <span>GREAT BOSS</span>
+                        <strong id="great-count">14</strong>
+                        <button class="category-toggle" type="button" data-toggle-category="great" data-category-name="Great Boss" aria-pressed="true" aria-label="Great Boss işaretlerini gizle" title="Great Boss işaretlerini gizle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="visibility-slash" d="m3 3 18 18"/></svg>
+                        </button>
+                    </div>
+                    <div class="legend-row">
+                        <span class="legend-pin category-pin invasion-pin" aria-hidden="true"><img class="legend-marker-image" src="../../images/mapgenie-invasion-pin.png" alt=""></span>
+                        <span>INVASION</span>
+                        <strong id="invasion-count">37</strong>
+                        <button class="category-toggle" type="button" data-toggle-category="invasion" data-category-name="Invasion" aria-pressed="true" aria-label="Invasion işaretlerini gizle" title="Invasion işaretlerini gizle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="visibility-slash" d="m3 3 18 18"/></svg>
+                        </button>
+                    </div>
+                    <div class="legend-row">
+                        <span class="legend-pin category-pin legendary-pin" aria-hidden="true"><img class="legend-marker-image" src="../../images/mapgenie-legendary-boss-pin.png" alt=""></span>
+                        <span>LEGENDARY BOSS</span>
+                        <strong id="legendary-count">16</strong>
+                        <button class="category-toggle" type="button" data-toggle-category="legendary" data-category-name="Legendary Boss" aria-pressed="true" aria-label="Legendary Boss işaretlerini gizle" title="Legendary Boss işaretlerini gizle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="visibility-slash" d="m3 3 18 18"/></svg>
+                        </button>
+                    </div>
+                    <div class="legend-row">
+                        <span class="legend-pin custom-pin" aria-hidden="true"><span class="category-icon"></span></span>
+                        <span>Benim raptiyelerim</span>
+                        <strong id="custom-count">0</strong>
+                        <button class="category-toggle" type="button" data-toggle-category="custom" data-category-name="Kişisel raptiye" aria-pressed="true" aria-label="Kişisel raptiye işaretlerini gizle" title="Kişisel raptiye işaretlerini gizle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="visibility-slash" d="m3 3 18 18"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <form class="pin-form" id="pin-form">
+                    <label for="pin-name">Kendi raptiyeni ekle</label>
+                    <p>Bir isim yaz, ardından haritada konumunu seç.</p>
+                    <div class="pin-input-row">
+                        <input id="pin-name" name="pinName" type="text" maxlength="40" placeholder="Örn. Gizli mağara" autocomplete="off" required>
+                        <button type="submit" id="add-pin-button">Ekle</button>
+                    </div>
+                </form>
+
+                <p class="map-help" id="map-status" role="status" aria-live="polite">Haritayı sürükleyerek gez; raptiyelerin üzerine gelince isimlerini gör.</p>
+            </aside>
+
+            <div class="map-panel" id="map-panel">
+                <div class="map-panel-top">
+                    <div>
+                        <span class="map-panel-kicker">INTERACTIVE WORLD MAP</span>
+                        <h2>The Lands Between</h2>
+                    </div>
+                    <span class="map-live"><span aria-hidden="true"></span> KEŞFE AÇIK</span>
+                </div>
+                <div class="map-viewport" id="map-viewport" tabindex="0" aria-label="Raptiyeleri görmek veya kendi raptiyeni yerleştirmek için harita alanı">
+                    <div class="map-content" id="map-content">
+                        <img class="world-map" src="../../css/backgrounds/eldenringmap.jpg" alt="The Lands Between bölgesinin Elden Ring haritası" draggable="false">
+                        <div class="map-pins" id="map-pins" aria-label="Boss ve kullanıcı raptiyeleri"></div>
+                    </div>
+                    <div class="map-compass" aria-hidden="true"><span>N</span><strong>↑</strong></div>
+                    <span class="map-scale" aria-hidden="true">THE LANDS BETWEEN</span>
+                    <div class="map-tools" aria-label="Harita kontrolleri">
+                        <button class="map-tool-button" id="zoom-in" type="button" aria-label="Haritayı büyüt" title="Büyüt">+</button>
+                        <output id="zoom-level" aria-live="polite">100%</output>
+                        <button class="map-tool-button" id="zoom-out" type="button" aria-label="Haritayı küçült" title="Küçült">−</button>
+                        <span class="map-tool-divider" aria-hidden="true"></span>
+                        <button class="map-tool-button fullscreen-button" id="fullscreen-toggle" type="button" aria-label="Haritayı tam ekran yap" title="Tam ekran">
+                            <svg class="fullscreen-enter" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M3 3l6 6m7-6h5v5m0-5-6 6M3 16v5h5m-5 0 6-6m10 6h-5m5 0v-5m0 5-6-6"/></svg>
+                            <svg class="fullscreen-exit" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v6H3m0 0 6-6m6 0v6h6m0 0-6-6M9 21v-6H3m0 0 6 6m6 0v-6h6m0 0-6 6"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="map-panel-bottom">
+                    <span><i class="legend-dot red-dot"></i> Boss</span>
+                    <span><i class="legend-dot green-dot"></i> Kişisel raptiye</span>
+                    <span class="map-hint">İsimleri görmek için raptiyelerin üzerine gel</span>
+                </div>
+            </div>
+        </section>
     </main>
     <footer>
         <p>&copy; 2026 Oyun Rehberi. Tüm hakları saklıdır.</p>
