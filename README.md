@@ -43,6 +43,8 @@ Oyun Atlası; Minecraft, Elden Ring, Terraria ve Seven Days to Die oyunları iç
 - Terraria boss, kaynak ve harita rehberleri
 - Elden Ring ve Seven Days to Die tanıtım sayfaları
 - Anasayfa, giriş, kayıt ve iletişim sayfaları
+- Açık/koyu tema tercihi, oyun ve kaynak araması, kişisel raptiyeler ve form taslakları tarayıcıda saklanır
+- Kayıt ve giriş statik demo olarak bu tarayıcıdaki yerel kullanıcı kayıtlarını kullanır
 
 ### Projeyi çalıştırma
 
@@ -53,7 +55,8 @@ Oyun Atlası; Minecraft, Elden Ring, Terraria ve Seven Days to Die oyunları iç
    ```
 
 2. Proje klasörünü Visual Studio Code ile açın.
-3. Live Server eklentisiyle `html/homepage.html` dosyasını başlatın.
+3. Live Server eklentisiyle `html/anasayfa/homepage.html` dosyasını başlatın.
 
 Proje statik dosyalardan oluşur; çalıştırmak için ayrıca bir sunucu uygulaması veya veritabanı kurulumu gerekmez.
+Kayıt ve giriş sistemi sunucu doğrulaması içermez; gerçek kullanıcı hesapları veya hassas veriler için kullanılmamalıdır.
 

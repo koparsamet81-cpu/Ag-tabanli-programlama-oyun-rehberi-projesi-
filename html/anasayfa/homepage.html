@@ -29,13 +29,13 @@
         <h1>Hoş Geldiniz</h1>
         <p>Bu, oyun rehberi web sitesinin ana sayfasıdır.</p>
     
-        <table>
+        <table id="game-list">
             <caption><h2>Oyun Listesi</h2></caption>
-            <tr>
-                <th colspan="4"><form width="100%">
-                    <label for="search">Oyun Ara:</label>
-                    <input type="text" placeholder="Oyun adı girin...">
-                    <input type="button" value="Ara"><br>
+            <tr class="game-search-row">
+                <th colspan="4"><form id="game-search-form" role="search">
+                    <label for="game-search">Oyun Ara:</label>
+                    <input id="game-search" name="q" type="search" placeholder="Oyun adı girin...">
+                    <button type="submit">Ara</button><br>
                 </form></th>
             </tr>
         

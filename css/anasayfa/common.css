@@ -5,16 +5,18 @@
   --text-color: #000000;
   --surface-bg: #fffaf0;
   --surface-border: rgba(0, 82, 141, 0.2);
+  --font-body: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-heading: "Trebuchet MS", "Segoe UI", sans-serif;
 }
 
 :root.dark-theme {
   color-scheme: dark;
-  --main-bg: #171915;
-  --header-bg: #00528d;
-  --footer-bg: #0d8473;
-  --text-color: #e8e2d5;
-  --surface-bg: #24251f;
-  --surface-border: rgba(224, 212, 177, 0.18);
+  --main-bg: #181c20;
+  --header-bg: #16344d;
+  --footer-bg: #14584f;
+  --text-color: #e8e3d9;
+  --surface-bg: #232a30;
+  --surface-border: rgba(143, 184, 209, 0.24);
 }
 
 * {
@@ -80,6 +82,29 @@ header nav {
   border-radius: 50%;
 }
 
+.profile-name {
+  max-width: 12rem;
+  overflow: hidden;
+  color: #fff4d1;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profile-name[hidden] {
+  display: none;
+}
+
+.form-status {
+  margin: 0.75rem 0 0;
+  color: var(--footer-bg);
+  font-weight: 600;
+}
+
+.form-status.is-error {
+  color: #b42318;
+}
+
 .theme-toggle {
   display: grid;
   flex: 0 0 40px;
@@ -135,12 +160,77 @@ body {
   flex-direction: column;
   color: var(--text-color);
   background-color: var(--main-bg);
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.96rem + 0.2vw, 1.1rem);
+  line-height: 1.6;
 }
 
 main {
   flex: 1;
   background-color: var(--main-bg);
   padding: 2rem;
+}
+
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6 {
+  margin-block: 0 0.65em;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+main h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+main h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+}
+
+main h3 {
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+}
+
+main h4 {
+  font-size: 1.2rem;
+}
+
+main h5 {
+  font-size: 1.05rem;
+}
+
+main h6 {
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+main p {
+  line-height: 1.75;
+}
+
+main > h1 + p,
+.map-intro > p:not(.eyebrow),
+.farm-intro,
+.recipe-intro {
+  max-width: 72ch;
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.eyebrow,
+.map-panel-kicker {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .auth-card {
@@ -163,12 +253,36 @@ footer {
 }
 
 html.dark-theme body > main {
-  background: var(--main-bg);
+  background-color: var(--main-bg);
+  background-blend-mode: multiply;
   color: var(--text-color);
 }
 
+html.dark-theme body.game-landing > main {
+  background-color: #f3e8d0;
+  background-blend-mode: normal;
+}
+
+html.dark-theme body.game-landing {
+  --main-bg: #f3e8d0;
+  --header-bg: #00528d;
+  --footer-bg: #0d8473;
+  --text-color: #000000;
+  --surface-bg: #fffaf0;
+  --surface-border: rgba(0, 82, 141, 0.2);
+  color-scheme: light;
+}
+
+html.dark-theme body.game-landing > main a {
+  color: #00528d;
+}
+
+html.dark-theme body.game-landing .profile-name {
+  color: #fff4d1;
+}
+
 html.dark-theme main a {
-  color: #8fc5f2;
+  color: #91c9ef;
 }
 
 html.dark-theme .auth-card,
@@ -190,19 +304,24 @@ html.dark-theme .zombie-species-card {
 
 html.dark-theme .boss-group > h2,
 html.dark-theme .recipe-group > h2 {
-  background-color: #292a24;
+  background-color: #263b49;
   color: var(--text-color);
 }
 
 html.dark-theme .boss-copy .boss-stats,
 html.dark-theme .recipe-result {
-  color: #b6d5eb;
+  color: #a9d2ec;
 }
 
 html.dark-theme .boss-animation,
 html.dark-theme .recipe-animation {
   border-color: var(--surface-border);
-  background-color: #30312b;
+  background-color: #302f2b;
+}
+
+html.dark-theme table th,
+html.dark-theme table td {
+  border-color: var(--surface-border);
 }
 
 html.dark-theme input,
@@ -212,6 +331,91 @@ html.dark-theme select {
   background-color: #20211d;
   color: var(--text-color);
   color-scheme: dark;
+}
+
+html.dark-theme input[type="submit"],
+html.dark-theme input[type="button"],
+html.dark-theme button[type="submit"] {
+  border-color: #347d75;
+  background-color: #225f59;
+  color: #f2eee5;
+}
+
+html.dark-theme input[type="submit"]:hover,
+html.dark-theme input[type="button"]:hover,
+html.dark-theme button[type="submit"]:hover {
+  background-color: #2d766d;
+}
+
+html.dark-theme .profile-name {
+  color: #f3d9a1;
+}
+
+html.dark-theme .form-status {
+  color: #8ed3b7;
+}
+
+html.dark-theme .form-status.is-error {
+  color: #ff9a91;
+}
+
+html.dark-theme .boss-progression,
+html.dark-theme .recipe-notes,
+html.dark-theme .skill-note,
+html.dark-theme .zombie-note,
+html.dark-theme .materials {
+  background-color: color-mix(in srgb, var(--surface-bg) 84%, #275e79);
+}
+
+html.dark-theme .material-row {
+  background-color: #29373b;
+}
+
+html.dark-theme .material-icon {
+  background-color: #35474d;
+}
+
+html.dark-theme #ores tbody tr {
+  background-color: #282724;
+}
+
+html.dark-theme #ores tbody td > span {
+  background-color: rgba(25, 28, 29, 0.92);
+  color: #f0eadf;
+}
+
+html.dark-theme #ores .rarity-white .rarity-label {
+  color: #ffffff;
+}
+
+html.dark-theme #ores .rarity-blue .rarity-label {
+  color: #83aaff;
+}
+
+html.dark-theme #ores .rarity-green .rarity-label {
+  color: #72d49b;
+}
+
+html.dark-theme #ores .rarity-orange .rarity-label {
+  color: #ffae72;
+}
+
+html.dark-theme #ores .rarity-lime .rarity-label {
+  color: #b0e76f;
+}
+
+html.dark-theme .girisbutton,
+html.dark-theme .kayıtbutton,
+html.dark-theme .iletisimbutton {
+  border: 1px solid #347d75;
+  background-color: #225f59;
+  color: #f2eee5;
+}
+
+html.dark-theme .girisbutton:hover,
+html.dark-theme .kayıtbutton:hover,
+html.dark-theme .iletisimbutton:hover {
+  background-color: #2d766d;
 }
 
 @media (max-width: 700px) {
@@ -257,6 +461,14 @@ html.dark-theme select {
     top: 8px;
     right: 0;
     margin: 0 12px;
+  }
+
+  .profile-name:not([hidden]) {
+    position: absolute;
+    top: 19px;
+    right: 110px;
+    max-width: min(35vw, 10rem);
+    font-size: 0.85rem;
   }
 
   .theme-toggle {
